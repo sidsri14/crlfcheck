@@ -1,0 +1,32 @@
+{
+  "name": "crlfcheck",
+  "version": "0.1.0",
+  "description": "Audit code for CRLF injection and HTTP response-splitting shapes",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "crlfcheck": "bin/crlfcheck.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "crlf-injection",
+    "response-splitting",
+    "header-injection",
+    "security",
+    "audit",
+    "linter"
+  ],
+  "license": "MIT",
+  "author": "Siddharth Srivastava"
+}
